@@ -1,6 +1,6 @@
 # csvtoolkit
 
-[![CI](https://github.com/yourusername/csvtoolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/yourusername/csvtoolkit/actions/workflows/ci.yml)
+[![CI](https://github.com/hananmd/csvtoolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/hananmd/csvtoolkit/actions/workflows/ci.yml)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -24,13 +24,13 @@ No external dependencies — only the Python standard library.
 ## Installation
 
 ```bash
-pip install git+https://github.com/yourusername/csvtoolkit.git
+pip install git+https://github.com/hananmd/csvtoolkit.git
 ```
 
 To pin to a specific version, use a tag or commit hash:
 
 ```bash
-pip install git+https://github.com/yourusername/csvtoolkit.git@v0.1.0
+pip install git+https://github.com/hananmd/csvtoolkit.git@v0.1.0
 ```
 
 ---
@@ -237,7 +237,7 @@ python examples/members_example.py
 
 ```bash
 # Clone and install in editable mode with dev dependencies
-git clone https://github.com/yourusername/csvtoolkit.git
+git clone https://github.com/hananmd/csvtoolkit.git
 cd csvtoolkit
 pip install -e ".[dev]"
 
