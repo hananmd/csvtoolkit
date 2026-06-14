@@ -33,7 +33,7 @@ dev = ["pytest>=7.0"]
 
 [project.urls]
 Homepage = "https://github.com/hananmd"
-Repository = "https://github.com/hananmd/csvtoolkit.git"
+Repository = "https://github.com/hananmd/csvtoolkit"
 Issues = "https://github.com/hananmd/csvtoolkit/issues"
 
 [tool.setuptools.packages.find]
